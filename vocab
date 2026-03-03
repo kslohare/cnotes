@@ -1,3 +1,18 @@
+>>>What Is the Use of Docker Volume?
+A Docker volume is used to store data outside the container, so that:
+    Data is not lost when container stops
+    Data survives container deletion
+    Multiple containers can share data
+🧠 Why Do We Need It?
+By default, containers are temporary (ephemeral).
+Think of a container like:🧪 A temporary lab experiment.If you delete it → everything inside is gone.
+But production apps need:
+    Databases
+    Logs
+    Uploaded files
+    Configs
+So Docker volumes act like:
+💾 A permanent hard disk attached to the container
 
 
 >>>Alchemy Meaning of Alchemy in Plain English - In simple words:
