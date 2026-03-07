@@ -1,3 +1,20 @@
+>>>docker
+Is a platform for
+packaging:Putting everything your app needs into one box
+When you build an application, it needs:
+    Code (Java, Python, etc.)
+    Libraries (like Spring Boot, Flask)
+    Runtime (Java JDK, Python)
+    OS dependencies
+    Config files
+distributing:(Sharing that package with others)
+Once your app is packaged as a Docker Image, you can:
+    Push it to Docker Hub
+    Store it in a private registry
+    Share it with your team
+    Deploy it in Kubernetes
+and running apps inside lightweight, portable units called containers.
+
 >>>What Is the Use of Docker Volume?
 A Docker volume is used to store data outside the container, so that:
     Data is not lost when container stops
