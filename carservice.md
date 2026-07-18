@@ -4,12 +4,20 @@
 | --- | ----------- | --: | -------: | -----------: | ---------: |
 | 1 | Windshield Washer Fluid (50 ml) *(Windshield Washer Fluid Refilled)* | 1 | 16.94 | 1.69 | 15.25 |
 | 2 | Cabin Air Filter *(Cabin Air Filter Replaced)* | 1 | 508.48 | 50.85 | 457.63 |
+| 5 | Cabin Air Filter (Particle Filter) | 1 | 250.00 | 250.00 | - | Cabin Air Filter Replaced |
 | 3 | Engine Oil Filter *(Engine Oil Filter Replaced)* | 1 | 94.92 | 9.49 | 85.43 |
+| 3 | Engine Oil Filter | 1 | 330.51 | 330.51 | - | Engine Oil Filter Replaced |
+| 4 | Maximile Ultra 4 L Engine Oil | 1 | 1,593.22 | 1,593.22 | - | Engine Oil Changed |
 | 4 | Engine Air Filter *(Engine Air Filter Replaced)* | 1 | 261.86 | 26.19 | 235.67 |
+| 1 | Oil Drain Plug Sealing Washer (Copper Washer) | 1 | 15.25 | 15.25 | - | Oil Drain Washer Replaced |
 | 5 | Oil Drain Gasket *(Oil Drain Gasket Replaced)* | 1 | 53.38 | 5.34 | 48.04 |
 | 6 | Spark Plug *(Spark Plugs Replaced)* | 4 | 295.76 | 118.30 | 1,064.74 |
 | 7 | Oil Drain Plug *(Oil Drain Plug Replaced)* | 1 | 288.98 | 28.90 | 260.08 |
 | 8 | Shell Helix Ultra AH 0W-30 API SP/C Engine Oil (3.5 L) *(Engine Oil Changed)* | 3.5 L | 1,021.18/L | 0 | 3,574.14 |
+| 2 | Inside Rear View Mirror (IRVM) Assembly | 1 | 562.71 | 562.71 | - | Inside Rear View Mirror Replaced |
+
+
+
 
 # Labour & Services
 
