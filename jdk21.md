@@ -707,3 +707,8 @@ Then explore preview and incubator features for awareness, experimentation, and 
 - [Oracle Java 21 Language Changes](https://docs.oracle.com/en/java/javase/21/language/java-language-changes-release.html)
 - [Oracle JDK 21 Migration Guide](https://docs.oracle.com/en/java/javase/21/migrate/jdk-migration-guide.html)
 - [OpenJDK JEP Index](https://openjdk.org/jeps/0)
+
+
+
+## State of Java 2026 Performance
+![alt text](image.png)
